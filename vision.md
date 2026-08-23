@@ -90,7 +90,7 @@ H3 — Future growth
      ├── Advanced reports
      ├── Multiple facilities
      └── Other validated product opportunities
-
+```
 | Horizon | Period | Objective | Epics / Features | Uncertainty |
 |---------|--------|-----------|------------------|-------------|
 | **H1 (Now)** | MVP / Initial development | Validate the complete digital football field reservation process | Availability, reservations, real payment, WhatsApp notifications, cancellation, reservation history, administrator management | Low |
