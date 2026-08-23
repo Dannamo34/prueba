@@ -90,3 +90,80 @@ H3 — Future growth
      ├── Advanced reports
      ├── Multiple facilities
      └── Other validated product opportunities
+
+| Horizon | Period | Objective | Epics / Features | Uncertainty |
+|---------|--------|-----------|------------------|-------------|
+| **H1 (Now)** | MVP / Initial development | Validate the complete digital football field reservation process | Availability, reservations, real payment, WhatsApp notifications, cancellation, reservation history, administrator management | Low |
+| **H2 (Next)** | Post-MVP | Improve the experience based on customer and administrator feedback | Reservation improvements, payment-flow improvements, notification improvements, administrator improvements and operational reports | Medium |
+| **H3 (Later)** | Future iterations | Expand the product only when validated by real usage | Multiple facilities, additional payment providers, advanced reports and other validated capabilities | High |
+
+## Product principles
+
+These principles guide design and prioritization decisions when there are
+trade-offs.
+
+1. **Customer first:** The reservation process must be simple and
+   understandable, allowing customers to find availability, reserve and
+   pay without unnecessary complexity.
+
+2. **Trust through transparency:** Customers must always have clear
+   information about field availability, reservation status and payment
+   status.
+
+3. **Payment must be real and reliable:** The MVP must use a real external
+   payment provider. Payment results must be correctly associated with
+   the corresponding reservation.
+
+4. **Communication is part of the experience:** A successful reservation
+   is not complete from the customer's perspective until the customer
+   receives the corresponding WhatsApp confirmation.
+
+5. **Protect the MVP scope:** New features must be evaluated against the
+   defined MVP and product vision. Features that do not contribute to the
+   core reservation process should be considered for later iterations.
+
+---
+
+## Product Definition of Done
+
+> For the MVP, Futbolix is considered product-ready when a customer can
+> successfully complete the core reservation flow and the administrator
+> can manage the information required to operate the football facility.
+
+**Objective:**
+
+Enable customers to complete a reliable digital football field
+reservation from availability consultation to real payment and WhatsApp
+confirmation, while providing administrators with the necessary tools to
+manage the facility.
+
+| Key Result | Baseline | Target | Date |
+|------------|----------|--------|------|
+| **KR1: Successful reservation completion** | Not measured | At least 90% of initiated reservations complete successfully | End of MVP |
+| **KR2: Payment completion rate** | Not measured | At least 90% of reservations that reach payment receive a confirmed payment result | End of MVP |
+| **KR3: Reservation confirmation** | Manual / not measured | 100% of successfully paid reservations generate a WhatsApp confirmation | End of MVP |
+| **KR4: Availability accuracy** | Not measured | At least 98% of displayed available slots are actually available | End of MVP |
+| **KR5: Reservation management** | Manual / not measured | Administrators can manage fields, schedules, prices, availability and reservations through the system | End of MVP |
+
+---
+
+## North Star Metric
+
+> **Percentage of reservations successfully completed with confirmed payment
+> and customer notification.**
+
+This metric represents the main value Futbolix delivers: allowing a
+customer to secure a football field through a complete digital process
+that includes availability, reservation, real payment and confirmation.
+
+---
+
+## Correlations
+
+- **Problem framing (the why)** → `03-product/problem-framing.md`
+- **Initial product context and MVP** → `01-context/`
+- **Product roadmap** → `03-product/roadmap.md`
+- **Product backlog** → `03-product/product-backlog.md`
+- **User stories that implement the vision** → `04-requirements/user-stories.md`
+- **Domain entities and business concepts** → `02-domain/`
+- **Operational KPIs** → `13-operations/README.md`
